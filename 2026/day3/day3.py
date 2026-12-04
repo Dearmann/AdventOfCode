@@ -13,7 +13,6 @@ square_count = 0
 for y, row in enumerate(grid):
   for x, char in enumerate(row):
     if char == '#':
-      isSquare = False
       for i in range(1, len(lines), 1):
         if x + i <= max_coord and grid[y][x + i] == '#':
           if y + i <= max_coord and grid[y + i][x] == '#':
@@ -29,7 +28,6 @@ square_count = 0
 for y, row in enumerate(grid):
   for x, char in enumerate(row):
     if char == '#':
-      isSquare = False
       for i in range(1, len(lines), 1):
         for rotation in range(0, len(lines), 1):
           if x + i <= max_coord and y + rotation <= max_coord and grid[y + rotation][x + i] == '#':
